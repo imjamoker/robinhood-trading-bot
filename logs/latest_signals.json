@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T05:17:34.321830+00:00",
+  "timestamp": "2026-12-01T06:36:50.777425+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -7,8 +7,8 @@
     {
       "ticker": "SPY",
       "action": "HOLD",
-      "price": 732.0549926757812,
-      "rsi": 61.3,
+      "price": 732.0800170898438,
+      "rsi": 61.34,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -30,7 +30,7 @@
       "ticker": "AAPL",
       "action": "HOLD",
       "price": 352.3858947753906,
-      "rsi": 47.6,
+      "rsi": 47.59,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -52,11 +52,11 @@
       "ticker": "NVDA",
       "action": "HOLD",
       "price": 152.3699951171875,
-      "rsi": 53.6,
+      "rsi": 53.59,
       "ema_trend": "BULLISH",
       "vwap_bias": "ABOVE",
       "confidence": 0,
-      "atr_pct": 0.0183,
+      "atr_pct": 0.0182,
       "reason": "RSI=53.6, trend=BULLISH, VWAP=ABOVE"
     }
   ],
