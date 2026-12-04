@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T23:05:07.619240+00:00",
+  "timestamp": "2026-12-04T23:38:39.622726+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -41,7 +41,7 @@
       "ticker": "MSFT",
       "action": "HOLD",
       "price": 450.0199890136719,
-      "rsi": 27.48,
+      "rsi": 27.51,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -56,7 +56,7 @@
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
-      "atr_pct": 0.0194,
+      "atr_pct": 0.0195,
       "reason": "RSI=32.6, trend=BEARISH, VWAP=AT"
     }
   ],
