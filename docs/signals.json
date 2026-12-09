@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T02:16:40.229934+00:00",
+  "timestamp": "2026-12-09T03:06:36.480258+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -41,7 +41,7 @@
       "ticker": "MSFT",
       "action": "SELL",
       "price": 476.82000732421875,
-      "rsi": 66.29,
+      "rsi": 66.28,
       "ema_trend": "BULLISH",
       "vwap_bias": "ABOVE",
       "confidence": 2,
@@ -52,7 +52,7 @@
       "ticker": "NVDA",
       "action": "HOLD",
       "price": 129.72000122070312,
-      "rsi": 31.38,
+      "rsi": 31.37,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -82,9 +82,29 @@
       "obv_slope": 1966550,
       "score": 31.97,
       "reason": "Net buy \u2191 3d streak: 0.03M \u2192 0.65M \u2192 1.97M | OBV +2.0M/day"
+    },
+    {
+      "ticker": "HLT",
+      "price": 375.1600036621094,
+      "net_buy_d1": -302997,
+      "net_buy_d2": 108259,
+      "net_buy_d3": 799886,
+      "trend_days": 3,
+      "obv_slope": 699290,
+      "score": 30.7,
+      "reason": "Net buy \u2191 3d streak: -0.30M \u2192 0.11M \u2192 0.80M | OBV +0.7M/day"
     }
   ],
   "net_buy_sell_signals": [
+    {
+      "ticker": "VYLR",
+      "price": 69.86000061035156,
+      "net_buy_d2": 34175,
+      "net_buy_d3": -3787885,
+      "obv_slope": -391740,
+      "score": 0.0,
+      "reason": "Net buy reversed: 0.03M \u2192 -3.79M | OBV -0.4M/day"
+    },
     {
       "ticker": "DTE",
       "price": 136.6199951171875,
@@ -149,6 +169,15 @@
       "reason": "Net buy reversed: -0.24M \u2192 -1.09M | OBV -1.0M/day"
     },
     {
+      "ticker": "GDDY",
+      "price": 100.4000015258789,
+      "net_buy_d2": -709591,
+      "net_buy_d3": -3144643,
+      "obv_slope": -4075790,
+      "score": 0.0,
+      "reason": "Net buy reversed: -0.71M \u2192 -3.14M | OBV -4.1M/day"
+    },
+    {
       "ticker": "NEE",
       "price": 85.38999938964844,
       "net_buy_d2": -2276289,
@@ -156,24 +185,6 @@
       "obv_slope": -6556790,
       "score": 0.0,
       "reason": "Net buy reversed: -2.28M \u2192 -8.94M | OBV -6.6M/day"
-    },
-    {
-      "ticker": "MOS",
-      "price": 20.15999984741211,
-      "net_buy_d2": -1273957,
-      "net_buy_d3": -4425998,
-      "obv_slope": -5484950,
-      "score": 0.0,
-      "reason": "Net buy reversed: -1.27M \u2192 -4.43M | OBV -5.5M/day"
-    },
-    {
-      "ticker": "AZO",
-      "price": 3018.949951171875,
-      "net_buy_d2": 278983,
-      "net_buy_d3": -411047,
-      "obv_slope": -74490,
-      "score": 0.0,
-      "reason": "Net buy reversed: 0.28M \u2192 -0.41M | OBV -0.1M/day"
     }
   ]
 }
