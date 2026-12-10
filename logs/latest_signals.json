@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T05:20:27.201198+00:00",
+  "timestamp": "2026-12-10T06:10:33.383131+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -45,19 +45,19 @@
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
-      "atr_pct": 0.0098,
+      "atr_pct": 0.0099,
       "reason": "RSI=44.1, trend=BEARISH, VWAP=AT"
     },
     {
       "ticker": "NVDA",
       "action": "HOLD",
-      "price": 132.9600067138672,
-      "rsi": 46.4,
+      "price": 132.88999938964844,
+      "rsi": 46.21,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.0198,
-      "reason": "RSI=46.4, trend=BEARISH, VWAP=AT"
+      "reason": "RSI=46.2, trend=BEARISH, VWAP=AT"
     }
   ],
   "net_buy_buy_signals": [
