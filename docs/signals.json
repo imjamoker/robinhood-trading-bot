@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T07:22:13.671557+00:00",
+  "timestamp": "2026-12-11T07:59:02.034703+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -41,7 +41,7 @@
       "ticker": "MSFT",
       "action": "BUY",
       "price": 441.2799987792969,
-      "rsi": 29.39,
+      "rsi": 29.4,
       "ema_trend": "BEARISH",
       "vwap_bias": "BELOW",
       "confidence": 2,
@@ -51,13 +51,13 @@
     {
       "ticker": "NVDA",
       "action": "BUY",
-      "price": 125.51000213623047,
-      "rsi": 33.11,
+      "price": 125.43499755859375,
+      "rsi": 32.89,
       "ema_trend": "BEARISH",
       "vwap_bias": "BELOW",
       "confidence": 2,
-      "atr_pct": 0.0166,
-      "reason": "RSI oversold (33.1) | price below VWAP"
+      "atr_pct": 0.0165,
+      "reason": "RSI oversold (32.9) | price below VWAP"
     }
   ],
   "net_buy_buy_signals": [
