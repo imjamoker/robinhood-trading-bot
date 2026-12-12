@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T08:35:50.442043+00:00",
+  "timestamp": "2026-12-12T09:00:26.548722+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -40,8 +40,8 @@
     {
       "ticker": "MSFT",
       "action": "HOLD",
-      "price": 439.7799987792969,
-      "rsi": 32.14,
+      "price": 439.75,
+      "rsi": 32.11,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -51,13 +51,13 @@
     {
       "ticker": "NVDA",
       "action": "HOLD",
-      "price": 127.44000244140625,
-      "rsi": 42.56,
+      "price": 127.41999816894531,
+      "rsi": 42.51,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.0139,
-      "reason": "RSI=42.6, trend=BEARISH, VWAP=AT"
+      "reason": "RSI=42.5, trend=BEARISH, VWAP=AT"
     }
   ],
   "net_buy_buy_signals": [
