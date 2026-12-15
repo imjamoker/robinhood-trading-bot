@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T13:36:05.182461+00:00",
+  "timestamp": "2026-12-15T14:29:26.635985+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -8,7 +8,7 @@
       "ticker": "SPY",
       "action": "HOLD",
       "price": 697.3900146484375,
-      "rsi": 31.9,
+      "rsi": 31.93,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -52,12 +52,12 @@
       "ticker": "NVDA",
       "action": "BUY",
       "price": 123.55000305175781,
-      "rsi": 34.84,
+      "rsi": 34.89,
       "ema_trend": "BEARISH",
       "vwap_bias": "BELOW",
       "confidence": 2,
       "atr_pct": 0.014,
-      "reason": "RSI oversold (34.8) | price below VWAP"
+      "reason": "RSI oversold (34.9) | price below VWAP"
     }
   ],
   "net_buy_buy_signals": [
