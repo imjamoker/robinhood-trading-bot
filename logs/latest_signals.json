@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T19:21:31.152754+00:00",
+  "timestamp": "2026-12-18T20:25:55.926666+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": true,
@@ -7,228 +7,272 @@
     {
       "ticker": "SPY",
       "action": "HOLD",
-      "price": 725.7899780273438,
-      "rsi": 71.34,
+      "price": 726.27001953125,
+      "rsi": 72.18,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
-      "atr_pct": 0.0051,
-      "reason": "RSI=71.3, trend=BULLISH, VWAP=AT"
+      "atr_pct": 0.0047,
+      "reason": "RSI=72.2, trend=BULLISH, VWAP=AT"
     },
     {
       "ticker": "QQQ",
       "action": "HOLD",
-      "price": 675.6760864257812,
-      "rsi": 75.56,
+      "price": 675.8800048828125,
+      "rsi": 75.63,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
-      "atr_pct": 0.0065,
+      "atr_pct": 0.0059,
       "reason": "RSI=75.6, trend=BULLISH, VWAP=AT"
     },
     {
       "ticker": "AAPL",
       "action": "HOLD",
-      "price": 337.82000732421875,
-      "rsi": 67.24,
+      "price": 337.1600036621094,
+      "rsi": 64.18,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
-      "atr_pct": 0.0068,
-      "reason": "RSI=67.2, trend=BULLISH, VWAP=AT"
+      "atr_pct": 0.0064,
+      "reason": "RSI=64.2, trend=BULLISH, VWAP=AT"
     },
     {
       "ticker": "MSFT",
-      "action": "HOLD",
-      "price": 450.45001220703125,
-      "rsi": 68.13,
+      "action": "SELL",
+      "price": 452.7049865722656,
+      "rsi": 70.17,
       "ema_trend": "BULLISH",
-      "vwap_bias": "AT",
-      "confidence": 0,
-      "atr_pct": 0.0085,
-      "reason": "RSI=68.1, trend=BULLISH, VWAP=AT"
+      "vwap_bias": "ABOVE",
+      "confidence": 2,
+      "atr_pct": 0.0082,
+      "reason": "RSI overbought (70.2) | price above VWAP"
     },
     {
       "ticker": "NVDA",
       "action": "SELL",
-      "price": 138.72000122070312,
-      "rsi": 69.9,
+      "price": 140.02000427246094,
+      "rsi": 72.95,
       "ema_trend": "BULLISH",
       "vwap_bias": "ABOVE",
       "confidence": 2,
-      "atr_pct": 0.0155,
-      "reason": "RSI overbought (69.9) | price above VWAP"
+      "atr_pct": 0.0145,
+      "reason": "RSI overbought (73.0) | price above VWAP"
     }
   ],
   "net_buy_buy_signals": [
     {
       "ticker": "MU",
-      "price": 801.1300048828125,
+      "price": 801.1699829101562,
       "net_buy_d1": 19182880,
-      "net_buy_d2": 23952309,
-      "net_buy_d3": 24411592,
+      "net_buy_d2": 24848879,
+      "net_buy_d3": 27016946,
       "trend_days": 4,
-      "obv_slope": 27298528,
-      "score": 67.3,
-      "reason": "Net buy \u2191 4d streak: 19.18M \u2192 23.95M \u2192 24.41M | OBV +27.3M/day"
+      "obv_slope": 26899173,
+      "score": 66.9,
+      "reason": "Net buy \u2191 4d streak: 19.18M \u2192 24.85M \u2192 27.02M | OBV +26.9M/day"
+    },
+    {
+      "ticker": "CCL",
+      "price": 31.46500015258789,
+      "net_buy_d1": 10193852,
+      "net_buy_d2": 22609772,
+      "net_buy_d3": 26884897,
+      "trend_days": 4,
+      "obv_slope": 17347979,
+      "score": 57.35,
+      "reason": "Net buy \u2191 4d streak: 10.19M \u2192 22.61M \u2192 26.88M | OBV +17.3M/day"
+    },
+    {
+      "ticker": "NCLH",
+      "price": 19.524999618530273,
+      "net_buy_d1": 8073583,
+      "net_buy_d2": 11878082,
+      "net_buy_d3": 15899595,
+      "trend_days": 4,
+      "obv_slope": 8870295,
+      "score": 48.87,
+      "reason": "Net buy \u2191 4d streak: 8.07M \u2192 11.88M \u2192 15.90M | OBV +8.9M/day"
+    },
+    {
+      "ticker": "MSFT",
+      "price": 452.7898864746094,
+      "net_buy_d1": -1591355,
+      "net_buy_d2": 17839394,
+      "net_buy_d3": 18149474,
+      "trend_days": 3,
+      "obv_slope": 18134135,
+      "score": 48.13,
+      "reason": "Net buy \u2191 3d streak: -1.59M \u2192 17.84M \u2192 18.15M | OBV +18.1M/day"
     },
     {
       "ticker": "APP",
-      "price": 486.0,
+      "price": 495.4599914550781,
       "net_buy_d1": 489377,
       "net_buy_d2": 1327614,
-      "net_buy_d3": 4034406,
+      "net_buy_d3": 5012238,
       "trend_days": 4,
-      "obv_slope": 5122832,
-      "score": 45.12,
-      "reason": "Net buy \u2191 4d streak: 0.49M \u2192 1.33M \u2192 4.03M | OBV +5.1M/day"
+      "obv_slope": 5323540,
+      "score": 45.32,
+      "reason": "Net buy \u2191 4d streak: 0.49M \u2192 1.33M \u2192 5.01M | OBV +5.3M/day"
     },
     {
       "ticker": "TSLA",
-      "price": 388.77880859375,
+      "price": 389.1300048828125,
       "net_buy_d1": -7397542,
-      "net_buy_d2": -396009,
-      "net_buy_d3": 14709808,
+      "net_buy_d2": -397962,
+      "net_buy_d3": 16775722,
       "trend_days": 3,
-      "obv_slope": 11962357,
-      "score": 41.96,
-      "reason": "Net buy \u2191 3d streak: -7.40M \u2192 -0.40M \u2192 14.71M | OBV +12.0M/day"
+      "obv_slope": 12364953,
+      "score": 42.36,
+      "reason": "Net buy \u2191 3d streak: -7.40M \u2192 -0.40M \u2192 16.78M | OBV +12.4M/day"
     },
     {
       "ticker": "GEN",
-      "price": 32.16999816894531,
+      "price": 32.185001373291016,
       "net_buy_d1": 313446,
       "net_buy_d2": 1263616,
-      "net_buy_d3": 2824369,
+      "net_buy_d3": 3248520,
       "trend_days": 4,
-      "obv_slope": 383235,
-      "score": 40.38,
-      "reason": "Net buy \u2191 4d streak: 0.31M \u2192 1.26M \u2192 2.82M | OBV +0.4M/day"
+      "obv_slope": 521908,
+      "score": 40.52,
+      "reason": "Net buy \u2191 4d streak: 0.31M \u2192 1.26M \u2192 3.25M | OBV +0.5M/day"
     },
     {
-      "ticker": "VST",
-      "price": 138.80999755859375,
-      "net_buy_d1": -143101,
-      "net_buy_d2": 2107156,
-      "net_buy_d3": 2414762,
-      "trend_days": 3,
-      "obv_slope": 4569000,
-      "score": 34.57,
-      "reason": "Net buy \u2191 3d streak: -0.14M \u2192 2.11M \u2192 2.41M | OBV +4.6M/day"
+      "ticker": "AXON",
+      "price": 440.4849853515625,
+      "net_buy_d1": 745211,
+      "net_buy_d2": 1342388,
+      "net_buy_d3": 1489176,
+      "trend_days": 4,
+      "obv_slope": 325833,
+      "score": 40.33,
+      "reason": "Net buy \u2191 4d streak: 0.75M \u2192 1.34M \u2192 1.49M | OBV +0.3M/day"
     },
     {
       "ticker": "AAPL",
-      "price": 337.8299865722656,
+      "price": 337.2131042480469,
       "net_buy_d1": 15002089,
-      "net_buy_d2": 32899237,
-      "net_buy_d3": 42922616,
+      "net_buy_d2": 32964080,
+      "net_buy_d3": 41176306,
       "trend_days": 3,
-      "obv_slope": 4006662,
-      "score": 34.01,
-      "reason": "Net buy \u2191 3d streak: 15.00M \u2192 32.90M \u2192 42.92M | OBV +4.0M/day"
+      "obv_slope": 4867736,
+      "score": 34.87,
+      "reason": "Net buy \u2191 3d streak: 15.00M \u2192 32.96M \u2192 41.18M | OBV +4.9M/day"
+    },
+    {
+      "ticker": "VST",
+      "price": 139.46499633789062,
+      "net_buy_d1": -143101,
+      "net_buy_d2": 2107156,
+      "net_buy_d3": 3153013,
+      "trend_days": 3,
+      "obv_slope": 4657208,
+      "score": 34.66,
+      "reason": "Net buy \u2191 3d streak: -0.14M \u2192 2.11M \u2192 3.15M | OBV +4.7M/day"
     },
     {
       "ticker": "APA",
-      "price": 40.189998626708984,
+      "price": 40.29999923706055,
       "net_buy_d1": -2647920,
       "net_buy_d2": 1094612,
-      "net_buy_d3": 1925858,
+      "net_buy_d3": 2862023,
       "trend_days": 3,
-      "obv_slope": 1369632,
-      "score": 31.37,
-      "reason": "Net buy \u2191 3d streak: -2.65M \u2192 1.09M \u2192 1.93M | OBV +1.4M/day"
+      "obv_slope": 1488182,
+      "score": 31.49,
+      "reason": "Net buy \u2191 3d streak: -2.65M \u2192 1.09M \u2192 2.86M | OBV +1.5M/day"
     }
   ],
   "net_buy_sell_signals": [
     {
       "ticker": "VMRK",
-      "price": 66.19000244140625,
+      "price": 66.08499908447266,
       "net_buy_d2": 467748,
-      "net_buy_d3": -2023424,
-      "obv_slope": -1248295,
+      "net_buy_d3": -2577464,
+      "obv_slope": -1319133,
       "score": 0.0,
-      "reason": "Net buy reversed: 0.47M \u2192 -2.02M | OBV -1.2M/day"
+      "reason": "Net buy reversed: 0.47M \u2192 -2.58M | OBV -1.3M/day"
     },
     {
       "ticker": "MRK",
-      "price": 136.30999755859375,
-      "net_buy_d2": 410517,
-      "net_buy_d3": -1392580,
-      "obv_slope": -4417048,
+      "price": 136.27999877929688,
+      "net_buy_d2": 410841,
+      "net_buy_d3": -1700723,
+      "obv_slope": -4593994,
       "score": 0.0,
-      "reason": "Net buy reversed: 0.41M \u2192 -1.39M | OBV -4.4M/day"
-    },
-    {
-      "ticker": "VYLR",
-      "price": 67.43000030517578,
-      "net_buy_d2": 323173,
-      "net_buy_d3": -943335,
-      "obv_slope": -1121228,
-      "score": 0.0,
-      "reason": "Net buy reversed: 0.32M \u2192 -0.94M | OBV -1.1M/day"
-    },
-    {
-      "ticker": "NWS",
-      "price": 29.135000228881836,
-      "net_buy_d2": 191695,
-      "net_buy_d3": -544755,
-      "obv_slope": -280597,
-      "score": 0.0,
-      "reason": "Net buy reversed: 0.19M \u2192 -0.54M | OBV -0.3M/day"
+      "reason": "Net buy reversed: 0.41M \u2192 -1.70M | OBV -4.6M/day"
     },
     {
       "ticker": "HLT",
-      "price": 350.7720031738281,
+      "price": 350.18499755859375,
       "net_buy_d2": -273471,
-      "net_buy_d3": -1245772,
-      "obv_slope": -108772,
+      "net_buy_d3": -1650104,
+      "obv_slope": -780999,
       "score": 0.0,
-      "reason": "Net buy reversed: -0.27M \u2192 -1.25M | OBV -0.1M/day"
+      "reason": "Net buy reversed: -0.27M \u2192 -1.65M | OBV -0.8M/day"
+    },
+    {
+      "ticker": "NWS",
+      "price": 29.149999618530273,
+      "net_buy_d2": 191695,
+      "net_buy_d3": -529483,
+      "obv_slope": -264375,
+      "score": 0.0,
+      "reason": "Net buy reversed: 0.19M \u2192 -0.53M | OBV -0.3M/day"
+    },
+    {
+      "ticker": "VYLR",
+      "price": 67.56500244140625,
+      "net_buy_d2": 323173,
+      "net_buy_d3": -774859,
+      "obv_slope": -1061203,
+      "score": 0.0,
+      "reason": "Net buy reversed: 0.32M \u2192 -0.77M | OBV -1.1M/day"
+    },
+    {
+      "ticker": "DOW",
+      "price": 25.655000686645508,
+      "net_buy_d2": 3609225,
+      "net_buy_d3": -5243154,
+      "obv_slope": -4631371,
+      "score": 0.0,
+      "reason": "Net buy reversed: 3.61M \u2192 -5.24M | OBV -4.6M/day"
     },
     {
       "ticker": "EW",
-      "price": 105.95999908447266,
+      "price": 106.05500030517578,
       "net_buy_d2": 493406,
-      "net_buy_d3": -750793,
-      "obv_slope": -1091339,
+      "net_buy_d3": -679497,
+      "obv_slope": -1153350,
       "score": 0.0,
-      "reason": "Net buy reversed: 0.49M \u2192 -0.75M | OBV -1.1M/day"
+      "reason": "Net buy reversed: 0.49M \u2192 -0.68M | OBV -1.2M/day"
     },
     {
       "ticker": "ADM",
-      "price": 61.314998626708984,
+      "price": 61.369998931884766,
       "net_buy_d2": 1337629,
-      "net_buy_d3": -1807775,
-      "obv_slope": -1410053,
+      "net_buy_d3": -1690935,
+      "obv_slope": -1476842,
       "score": 0.0,
-      "reason": "Net buy reversed: 1.34M \u2192 -1.81M | OBV -1.4M/day"
+      "reason": "Net buy reversed: 1.34M \u2192 -1.69M | OBV -1.5M/day"
+    },
+    {
+      "ticker": "AZO",
+      "price": 2934.93994140625,
+      "net_buy_d2": 98231,
+      "net_buy_d3": -92786,
+      "obv_slope": -91277,
+      "score": 0.0,
+      "reason": "Net buy reversed: 0.10M \u2192 -0.09M | OBV -0.1M/day"
     },
     {
       "ticker": "NKE",
-      "price": 32.05500030517578,
-      "net_buy_d2": 27010093,
-      "net_buy_d3": -32868556,
-      "obv_slope": -8057371,
+      "price": 32.275001525878906,
+      "net_buy_d2": 27242094,
+      "net_buy_d3": -24664226,
+      "obv_slope": -9157829,
       "score": 0.0,
-      "reason": "Net buy reversed: 27.01M \u2192 -32.87M | OBV -8.1M/day"
-    },
-    {
-      "ticker": "GIS",
-      "price": 30.165000915527344,
-      "net_buy_d2": 8443972,
-      "net_buy_d3": -9990877,
-      "obv_slope": -4288677,
-      "score": 0.0,
-      "reason": "Net buy reversed: 8.44M \u2192 -9.99M | OBV -4.3M/day"
-    },
-    {
-      "ticker": "INTU",
-      "price": 276.06500244140625,
-      "net_buy_d2": 709386,
-      "net_buy_d3": -742348,
-      "obv_slope": -1115637,
-      "score": 0.0,
-      "reason": "Net buy reversed: 0.71M \u2192 -0.74M | OBV -1.1M/day"
+      "reason": "Net buy reversed: 27.24M \u2192 -24.66M | OBV -9.2M/day"
     }
   ]
 }
