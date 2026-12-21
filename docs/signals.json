@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T22:17:43.788803+00:00",
+  "timestamp": "2026-12-21T22:54:32.270778+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -7,8 +7,8 @@
     {
       "ticker": "SPY",
       "action": "HOLD",
-      "price": 731.5399780273438,
-      "rsi": 74.59,
+      "price": 731.5499877929688,
+      "rsi": 74.61,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -143,7 +143,7 @@
       "ticker": "YUM",
       "price": 162.0500030517578,
       "net_buy_d2": -1065014,
-      "net_buy_d3": -2154208,
+      "net_buy_d3": -2148649,
       "obv_slope": -303673,
       "score": 0.0,
       "reason": "Net buy reversed: -1.07M \u2192 -2.15M | OBV -0.3M/day"
