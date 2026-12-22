@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T21:19:44.829797+00:00",
+  "timestamp": "2026-12-22T21:48:41.359918+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -8,7 +8,7 @@
       "ticker": "SPY",
       "action": "HOLD",
       "price": 728.6799926757812,
-      "rsi": 62.81,
+      "rsi": 62.8,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -29,13 +29,13 @@
     {
       "ticker": "AAPL",
       "action": "HOLD",
-      "price": 341.54998779296875,
-      "rsi": 61.08,
+      "price": 341.6000061035156,
+      "rsi": 61.3,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.005,
-      "reason": "RSI=61.1, trend=BULLISH, VWAP=AT"
+      "reason": "RSI=61.3, trend=BULLISH, VWAP=AT"
     },
     {
       "ticker": "MSFT",
@@ -77,11 +77,11 @@
       "price": 107.81999969482422,
       "net_buy_d1": 771640,
       "net_buy_d2": 979337,
-      "net_buy_d3": 3533857,
+      "net_buy_d3": 2958605,
       "trend_days": 3,
       "obv_slope": 2572256,
       "score": 32.57,
-      "reason": "Net buy \u2191 3d streak: 0.77M \u2192 0.98M \u2192 3.53M | OBV +2.6M/day"
+      "reason": "Net buy \u2191 3d streak: 0.77M \u2192 0.98M \u2192 2.96M | OBV +2.6M/day"
     },
     {
       "ticker": "IRM",
