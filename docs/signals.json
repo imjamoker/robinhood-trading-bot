@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T20:21:43.531814+00:00",
+  "timestamp": "2026-12-24T21:11:56.621503+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -8,7 +8,7 @@
       "ticker": "SPY",
       "action": "HOLD",
       "price": 739.2990112304688,
-      "rsi": 75.81,
+      "rsi": 75.82,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -30,7 +30,7 @@
       "ticker": "AAPL",
       "action": "HOLD",
       "price": 345.739990234375,
-      "rsi": 71.71,
+      "rsi": 71.72,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -143,7 +143,7 @@
       "price": 409.25,
       "net_buy_d1": -260055,
       "net_buy_d2": -167992,
-      "net_buy_d3": 23055,
+      "net_buy_d3": 24008,
       "trend_days": 3,
       "obv_slope": 5838,
       "score": 30.01,
@@ -191,10 +191,10 @@
       "ticker": "MU",
       "price": 760.1900024414062,
       "net_buy_d2": 8060060,
-      "net_buy_d3": -10043940,
+      "net_buy_d3": -9989046,
       "obv_slope": -24970223,
       "score": 0.0,
-      "reason": "Net buy reversed: 8.06M \u2192 -10.04M | OBV -25.0M/day"
+      "reason": "Net buy reversed: 8.06M \u2192 -9.99M | OBV -25.0M/day"
     },
     {
       "ticker": "KEYS",
@@ -227,10 +227,10 @@
       "ticker": "SNDK",
       "price": 87.45999908447266,
       "net_buy_d2": 46387361,
-      "net_buy_d3": -30546102,
+      "net_buy_d3": -30505450,
       "obv_slope": -14018133,
       "score": 0.0,
-      "reason": "Net buy reversed: 46.39M \u2192 -30.55M | OBV -14.0M/day"
+      "reason": "Net buy reversed: 46.39M \u2192 -30.51M | OBV -14.0M/day"
     },
     {
       "ticker": "LITE",
