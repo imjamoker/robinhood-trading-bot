@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T00:33:56.082765+00:00",
+  "timestamp": "2026-12-29T00:51:15.632625+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -13,13 +13,13 @@
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.0025,
-      "reason": "RSI=68.9, trend=BULLISH, VWAP=AT"
+      "reason": "RSI=68.8, trend=BULLISH, VWAP=AT"
     },
     {
       "ticker": "QQQ",
       "action": "HOLD",
       "price": 678.7000122070312,
-      "rsi": 60.48,
+      "rsi": 60.49,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -30,7 +30,7 @@
       "ticker": "AAPL",
       "action": "HOLD",
       "price": 343.7699890136719,
-      "rsi": 58.71,
+      "rsi": 58.7,
       "ema_trend": "BULLISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -66,11 +66,11 @@
       "price": 79.43000030517578,
       "net_buy_d1": -678939,
       "net_buy_d2": 493185,
-      "net_buy_d3": 2112056,
+      "net_buy_d3": 2061030,
       "trend_days": 4,
       "obv_slope": 2718277,
       "score": 42.72,
-      "reason": "Net buy \u2191 4d streak: -0.68M \u2192 0.49M \u2192 2.11M | OBV +2.7M/day"
+      "reason": "Net buy \u2191 4d streak: -0.68M \u2192 0.49M \u2192 2.06M | OBV +2.7M/day"
     },
     {
       "ticker": "PHM",
@@ -225,15 +225,6 @@
       "reason": "Net buy reversed: 0.01M \u2192 -0.12M | OBV -0.1M/day"
     },
     {
-      "ticker": "ALGN",
-      "price": 145.92999267578125,
-      "net_buy_d2": -14343,
-      "net_buy_d3": -156108,
-      "obv_slope": -115904,
-      "score": 0.0,
-      "reason": "Net buy reversed: -0.01M \u2192 -0.16M | OBV -0.1M/day"
-    },
-    {
       "ticker": "RMD",
       "price": 241.24000549316406,
       "net_buy_d2": 82409,
@@ -241,6 +232,15 @@
       "obv_slope": -7910,
       "score": 0.0,
       "reason": "Net buy reversed: 0.08M \u2192 -0.72M | OBV -0.0M/day"
+    },
+    {
+      "ticker": "ALGN",
+      "price": 145.92999267578125,
+      "net_buy_d2": -14343,
+      "net_buy_d3": -149051,
+      "obv_slope": -115904,
+      "score": 0.0,
+      "reason": "Net buy reversed: -0.01M \u2192 -0.15M | OBV -0.1M/day"
     },
     {
       "ticker": "MAS",
@@ -282,10 +282,10 @@
       "ticker": "STZ",
       "price": 130.9199981689453,
       "net_buy_d2": -219420,
-      "net_buy_d3": -1149210,
+      "net_buy_d3": -1187039,
       "obv_slope": -482087,
       "score": 0.0,
-      "reason": "Net buy reversed: -0.22M \u2192 -1.15M | OBV -0.5M/day"
+      "reason": "Net buy reversed: -0.22M \u2192 -1.19M | OBV -0.5M/day"
     },
     {
       "ticker": "EXE",
