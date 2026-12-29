@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T22:34:36.368936+00:00",
+  "timestamp": "2026-12-29T22:58:01.272793+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -29,13 +29,13 @@
     {
       "ticker": "AAPL",
       "action": "HOLD",
-      "price": 343.4100036621094,
-      "rsi": 54.63,
+      "price": 343.3800048828125,
+      "rsi": 54.47,
       "ema_trend": "NEUTRAL",
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.0035,
-      "reason": "RSI=54.6, trend=NEUTRAL, VWAP=AT"
+      "reason": "RSI=54.5, trend=NEUTRAL, VWAP=AT"
     },
     {
       "ticker": "MSFT",
@@ -251,10 +251,10 @@
       "ticker": "NFLX",
       "price": 63.029998779296875,
       "net_buy_d2": -3275954,
-      "net_buy_d3": -31171516,
+      "net_buy_d3": -31542655,
       "obv_slope": -1963883,
       "score": 0.0,
-      "reason": "Net buy reversed: -3.28M \u2192 -31.17M | OBV -2.0M/day"
+      "reason": "Net buy reversed: -3.28M \u2192 -31.54M | OBV -2.0M/day"
     },
     {
       "ticker": "PODD",
