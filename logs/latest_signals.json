@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T22:40:11.658929+00:00",
+  "timestamp": "2026-12-30T23:08:47.771989+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -7,13 +7,13 @@
     {
       "ticker": "SPY",
       "action": "HOLD",
-      "price": 729.6099853515625,
-      "rsi": 40.31,
+      "price": 729.5800170898438,
+      "rsi": 40.21,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.0027,
-      "reason": "RSI=40.3, trend=BEARISH, VWAP=AT"
+      "reason": "RSI=40.2, trend=BEARISH, VWAP=AT"
     },
     {
       "ticker": "QQQ",
@@ -30,7 +30,7 @@
       "ticker": "AAPL",
       "action": "HOLD",
       "price": 339.80999755859375,
-      "rsi": 41.49,
+      "rsi": 41.51,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -57,7 +57,7 @@
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.0087,
-      "reason": "RSI=40.1, trend=BEARISH, VWAP=AT"
+      "reason": "RSI=40.2, trend=BEARISH, VWAP=AT"
     }
   ],
   "net_buy_buy_signals": [
@@ -114,7 +114,7 @@
       "ticker": "DE",
       "price": 627.6799926757812,
       "net_buy_d2": -6157,
-      "net_buy_d3": -434888,
+      "net_buy_d3": -434021,
       "obv_slope": -384716,
       "score": 0.0,
       "reason": "Net buy reversed: -0.01M \u2192 -0.43M | OBV -0.4M/day"
