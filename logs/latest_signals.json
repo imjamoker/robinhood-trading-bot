@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T23:04:25.734610+00:00",
+  "timestamp": "2027-01-02T00:22:50.738646+00:00",
   "mode": "full_universe",
   "universe_size": 503,
   "market_open": false,
@@ -8,7 +8,7 @@
       "ticker": "SPY",
       "action": "HOLD",
       "price": 723.0900268554688,
-      "rsi": 35.79,
+      "rsi": 35.76,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -19,7 +19,7 @@
       "ticker": "QQQ",
       "action": "HOLD",
       "price": 662.469970703125,
-      "rsi": 38.27,
+      "rsi": 38.26,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
@@ -30,12 +30,12 @@
       "ticker": "AAPL",
       "action": "HOLD",
       "price": 336.8399963378906,
-      "rsi": 35.62,
+      "rsi": 35.65,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.0045,
-      "reason": "RSI=35.6, trend=BEARISH, VWAP=AT"
+      "reason": "RSI=35.7, trend=BEARISH, VWAP=AT"
     },
     {
       "ticker": "MSFT",
@@ -51,13 +51,13 @@
     {
       "ticker": "NVDA",
       "action": "HOLD",
-      "price": 134.77999877929688,
-      "rsi": 36.86,
+      "price": 134.83999633789062,
+      "rsi": 37.12,
       "ema_trend": "BEARISH",
       "vwap_bias": "AT",
       "confidence": 0,
       "atr_pct": 0.0082,
-      "reason": "RSI=36.9, trend=BEARISH, VWAP=AT"
+      "reason": "RSI=37.1, trend=BEARISH, VWAP=AT"
     }
   ],
   "net_buy_buy_signals": [
